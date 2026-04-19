@@ -1,0 +1,110 @@
+{
+  "nav": {
+    "home": "Home",
+    "map": "Map",
+    "routes": "Routes",
+    "schedule": "Schedule",
+    "more": "More"
+  },
+  "header": {
+    "accessibility": "Accessibility",
+    "notifications": "Notifications"
+  },
+  "chat": {
+    "placeholder": "Ask me anything about the stadium...",
+    "title": "VenueIQ AI Assistant",
+    "subtitle": "Powered by Gemini 1.5 Flash",
+    "welcome": "Welcome to Wankhede Stadium! 🏏 I'm VenueIQ, your AI assistant for today's MI vs CSK match. How can I help you?",
+    "quick": {
+      "exit": "Where's the least crowded exit?",
+      "food": "Best time to get food?",
+      "restroom": "Where's my nearest restroom?",
+      "halftime": "How long until innings break?",
+      "medical": "Is there a medical station nearby?",
+      "gate": "Best route to Gate 3?"
+    },
+    "error": "AI is temporarily unavailable. Please retry.",
+    "listening": "Listening..."
+  },
+  "heatmap": {
+    "title": "Live Crowd Heatmap",
+    "legend_low": "Low (<40%)",
+    "legend_mod": "Moderate (40-70%)",
+    "legend_high": "High (>70%)",
+    "auto_refresh": "Auto-refreshes every 15s",
+    "click_zone": "Tap a zone for details"
+  },
+  "routing": {
+    "title": "Smart Route Finder",
+    "from": "Starting Zone",
+    "to": "Destination",
+    "find": "Find Best Route",
+    "walk_time": "Walking time",
+    "congestion": "Congestion",
+    "steps": "Step-by-step directions"
+  },
+  "waittimes": {
+    "title": "Live Wait Times",
+    "best_alt": "Best Alternative",
+    "minutes": "min",
+    "food": "Food & Drinks",
+    "restroom": "Restrooms",
+    "medical": "Medical",
+    "exit": "Gates & Exits",
+    "shop": "Shopping"
+  },
+  "schedule": {
+    "title": "Match Schedule",
+    "event": "IPL 2026 — MI vs CSK",
+    "venue": "Wankhede Stadium, Mumbai",
+    "you_are_here": "YOU ARE HERE",
+    "next_in": "Next milestone in"
+  },
+  "alerts": {
+    "no_alerts": "No active alerts",
+    "dismiss": "Dismiss"
+  },
+  "lostfound": {
+    "title": "Lost & Found",
+    "describe": "Describe your lost item",
+    "search": "Search for it",
+    "report": "Report Found Item",
+    "confidence": "Match confidence",
+    "status_lost": "Lost",
+    "status_found": "Found at"
+  },
+  "surge": {
+    "title": "Crowd Surge Prediction",
+    "warning": "will surge in ~{minutes} min",
+    "safe": "no surge expected",
+    "forecast": "60-min forecast"
+  },
+  "seat": {
+    "title": "Seat Navigator",
+    "stand": "Stand",
+    "row": "Row",
+    "seat": "Seat #",
+    "find": "Find My Facilities",
+    "nearest_restroom": "Nearest Restroom",
+    "nearest_food": "Nearest Food",
+    "nearest_exit": "Nearest Exit",
+    "nearest_medical": "Nearest Medical",
+    "navigate": "Navigate There"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "password": "Admin Password",
+    "enter": "Enter",
+    "push_alert": "Push Alert",
+    "update_density": "Update Zone Density"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "close": "Close",
+    "minutes": "min walk",
+    "percent": "% full",
+    "live": "LIVE"
+  }
+}
